@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Estimativa preliminar de escritura, registro, matrícula, ITBI e ITCMD."><meta name="theme-color" content="#071c2f"><title>Calculadora de Custos | Sávio Escrevente</title><link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=20261001r3"></head><body><a class="skip-link" href="#conteudo">Ir para o conteúdo</a><header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span><strong>Sávio Escrevente</strong><small>Orientação notarial • segurança documental</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button><nav class="nav" id="nav"><a class="" href="index.html">Início</a><a class="" href="servicos.html">Serviços</a><a class="" href="parceiros.html">Para Profissionais</a><a class="active" href="calculadora.html">Calculadora</a><a class="" href="checklist.html">Checklist</a><a class="" href="conteudos.html">Conteúdos</a><a class="" href="sobre.html">Sobre</a><a class="nav-cta" href="sobre.html#contato">WhatsApp</a></nav></div></header>
+<section class="page-hero"><div class="container"><div class="breadcrumbs"><span>Início</span><span>›</span><span>Calculadora</span></div><span class="eyebrow">Estimativa orientativa • revisão humana</span><h1>Calculadora de Custos</h1><p>Veja uma composição preliminar de escritura, tributo, matrícula e registro. O resultado é orientativo e precisa ser revisado, consolidado e validado pelo escrevente.</p></div></section>
+<main id="conteudo">
+<section class="section surface"><div class="container calc-layout">
+  <div class="form-panel reveal">
+    <span class="eyebrow">Orçamento preliminar</span>
+    <h2 class="calc-title">Monte sua estimativa em poucos passos</h2>
+    <p class="muted" style="margin-top:0;line-height:1.6;">Informe apenas os dados essenciais. Se o caso tiver particularidades, marque-as para que a validação pelo WhatsApp já chegue contextualizada.</p>
+
+    <section class="calc-section" aria-labelledby="calcAtoTitle">
+      <div class="calc-section-title"><span class="calc-step">1</span><h3 id="calcAtoTitle">Escolha o tipo de ato</h3></div>
+      <div class="option-grid">
+        <label class="option-card active"><input type="radio" name="ato" value="cv" checked><strong>Compra e Venda</strong><span>Transferência onerosa do imóvel.</span></label>
+        <label class="option-card"><input type="radio" name="ato" value="doacao"><strong>Doação Simples</strong><span>Transferência sem pagamento.</span></label>
+        <label class="option-card"><input type="radio" name="ato" value="doacao_usufruto"><strong>Doação + Usufruto</strong><span>Doação com manutenção do direito de uso.</span></label>
+      </div>
+    </section>
+
+    <section class="calc-section" aria-labelledby="calcDadosTitle">
+      <div class="calc-section-title"><span class="calc-step">2</span><h3 id="calcDadosTitle">Informe os dados básicos</h3></div>
+      <div class="form-grid">
+        <div class="field"><label for="valor">Valor do imóvel / negócio</label><input id="valor" inputmode="decimal" placeholder="Ex.: 800.000,00" autocomplete="off"></div>
+        <div class="field"><label for="matriculas">Quantidade de matrículas</label><input id="matriculas" type="number" min="1" max="20" value="1"></div>
+        <div class="field" id="itbiWrap"><label for="aliquota">Alíquota estimada do ITBI</label><select id="aliquota"><option value="2">2,0%</option><option value="2.5">2,5%</option><option value="3">3,0%</option><option value="1">1,0%</option></select></div>
+        <div class="field" id="itcmdWrap" hidden><label>ITCMD de referência</label><input value="4,0% — referência SP" disabled></div>
+        <div class="field full" id="usufNote" hidden><div class="security-note"><strong>Doação com reserva de usufruto.</strong> Para esta prévia, a calculadora separa nua-propriedade e usufruto conforme a configuração do sistema. A validação do caso concreto é obrigatória.</div></div>
+      </div>
+    </section>
+
+    <section class="calc-section" aria-labelledby="calcDetalhesTitle">
+      <div class="calc-section-title"><span class="calc-step">3</span><h3 id="calcDetalhesTitle">Sinalize particularidades</h3></div>
+      <div class="complex-grid">
+        <label class="check-item"><input class="complex" type="checkbox" value="pagamento parcelado"><span>Pagamento parcelado</span></label>
+        <label class="check-item"><input class="complex" type="checkbox" value="financiamento"><span>Financiamento</span></label>
+        <label class="check-item"><input class="complex" type="checkbox" value="mais de um imóvel"><span>Mais de um imóvel</span></label>
+        <label class="check-item"><input class="complex" type="checkbox" value="procuração ou representação"><span>Procuração / representação</span></label>
+      </div>
+      <div class="field full" style="margin-top:13px;"><label for="obs">Detalhes do caso (opcional)</label><textarea id="obs" maxlength="350" placeholder="Ex.: parte do preço será paga após a escritura; imóvel possui divergência cadastral..."></textarea></div>
+
+      <details class="pdf-meta-details">
+        <summary>Personalizar o PDF do orçamento <span>opcional</span></summary>
+        <div class="form-grid pdf-meta-grid">
+          <div class="field"><label for="orcCliente">Solicitante / cliente</label><input id="orcCliente" maxlength="100" placeholder="Nome para constar no PDF"></div>
+          <div class="field"><label for="orcContato">Contato</label><input id="orcContato" maxlength="100" placeholder="Telefone ou e-mail"></div>
+          <div class="field"><label for="orcReferencia">Referência</label><input id="orcReferencia" maxlength="100" placeholder="Ex.: Imóvel da Rua X / proposta 123"></div>
+          <div class="field"><label for="orcValidade">Validade indicativa</label><select id="orcValidade"><option value="15">15 dias</option><option value="30" selected>30 dias</option><option value="60">60 dias</option><option value="90">90 dias</option></select></div>
+        </div>
+        <p class="pdf-meta-help">Esses dados servem apenas para identificar a prévia. O PDF continuará marcado como <strong>estimativa preliminar não validada</strong>.</p>
+      </details>
+    </section>
+
+    <div id="calcError" class="security-note" style="margin-top:15px;color:#8b4338;background:#fff6f3;border-color:#efcbc2" hidden>Informe um valor válido para continuar.</div>
+    <div class="calc-actions"><button id="calcular" class="button button-dark" type="button">Calcular estimativa</button><button id="limpar" class="button button-outline" type="button">Limpar campos</button></div>
+  </div>
+
+  <span id="mobileResultAnchor" class="mobile-result-anchor" aria-hidden="true"></span>
+  <aside class="result-panel reveal" id="resultPanel" aria-live="polite">
+    <span class="eyebrow">Resultado</span><h2 class="calc-title">Estimativa de custos</h2><p class="muted" style="margin-top:0;line-height:1.6;">Os valores são separados por componente para facilitar sua leitura. Eles não constituem orçamento definitivo.</p>
+    <div id="empty" class="security-note">Preencha os dados e toque em <strong>Calcular estimativa</strong>.</div>
+    <div id="resultBody" hidden><div id="lines"></div><div class="result-total"><div><small>Total preliminar</small><span>Itens considerados na estimativa</span></div><strong id="total">R$ 0,00</strong></div><div class="security-note"><strong>Revisão obrigatória.</strong> Natureza jurídica, base de cálculo, número de atos, documentos, município e particularidades tributárias podem alterar o valor.</div><div class="result-actions"><button id="downloadPdf" type="button" class="button button-dark full">Baixar orçamento em PDF</button><button id="send" type="button" class="button button-primary full">Enviar para validação no WhatsApp</button></div><p class="pdf-result-help">O PDF é emitido como <strong>pré-orçamento / estimativa preliminar</strong> e traz a ressalva de validação obrigatória pelo escrevente.</p><p id="basis" class="muted" style="font-size:.83rem;line-height:1.55;"></p></div>
+  </aside>
+</div></section>
+<section class="section dark-band"><div class="container"><div class="section-head"><div><span class="eyebrow">Informação importante</span><h2>Esta é apenas uma estimativa.</h2><p style="color:rgba(255,255,255,.72);">A calculadora foi desenhada para orientar, não para substituir a qualificação documental, a conferência do tabelionato responsável nem eventual análise tributária específica.</p></div><a class="button button-primary" href="checklist.html">Organizar documentos</a></div></div></section>
+</main><footer class="site-footer"><div class="container footer-top"><div><strong>Sávio Escrevente</strong><p>Orientação técnica e documental para atos notariais, com foco em clareza, prevenção e segurança.</p></div><div><strong>Navegação</strong><ul><li><a href="index.html">Início</a></li><li><a href="servicos.html">Serviços</a></li><li><a href="parceiros.html">Para Profissionais</a></li></ul></div><div><strong>Ferramentas</strong><ul><li><a href="calculadora.html">Calculadora</a></li><li><a href="checklist.html">Checklist</a></li><li><a href="conteudos.html">Caderno do Cartório</a></li></ul></div><div><strong>Contato</strong><ul><li><a href="https://wa.me/5512992490522">WhatsApp • (12) 99249-0522</a></li><li><a href="mailto:contato@savioescrevente.com">contato@savioescrevente.com</a></li><li>Site pessoal e informativo.</li></ul></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Sávio Escrevente.</span><span>O conteúdo não substitui a qualificação formal do tabelionato competente nem assessoria jurídica ou tributária quando necessária.</span></div></footer><script src="script.js?v=20261001r3"></script><script src="pdf-budget.js?v=20261001r3"></script><script src="calculator.js?v=20261001r3"></script></body></html>
