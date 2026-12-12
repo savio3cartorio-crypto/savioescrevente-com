@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.savioescrevente.com/sitemap.xml
+Sitemap: https://savioescrevente.com/sitemap.xml
