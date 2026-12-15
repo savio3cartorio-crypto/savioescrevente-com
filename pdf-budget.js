@@ -95,8 +95,8 @@
     // Cabeçalho inspirado no sistema de orçamento fornecido.
     c.text(m,806,'PRÉ-ORÇAMENTO NOTARIAL',7.2,'F2',gold);
     c.text(m,787,'Sávio Escrevente',17,'F3',navy);
-    c.text(m,773,'Orientação notarial e documental • WhatsApp (12) 99249-0522',7.6,'F1',muted);
-    c.text(m,761,'Documento informativo gerado pelo portal savioescrevente.com',7.2,'F1',muted);
+    c.text(m,773,'Escrevente do 3º Tabelião de Notas de Taubaté-SP • atendimento em home office',7.6,'F1',muted);
+    c.text(m,761,'WhatsApp (12) 99249-0522 • seg–sex 8h30–12h e 13h30–18h • savioescrevente.com/calculadora.html',7.2,'F1',muted);
     c.rect(421,760,138,50,'#F7FAFD',line,0.8);
     c.rect(421,807,138,3,gold,null,0);
     c.text(431,794,'ORÇAMENTO Nº',6.6,'F2',muted);
@@ -140,13 +140,13 @@
     y-=50;
 
     c.rect(m,y-38,contentW,38,warnBg,gold,.8);
-    c.text(m+9,y-14,'VALIDAÇÃO PENDENTE • REVISÃO OBRIGATÓRIA PELO ESCREVENTE',7.2,'F2',warnText);
+    c.text(m+9,y-14,'ESTIMATIVA PRELIMINAR — NÃO VALIDADA • REVISÃO OBRIGATÓRIA PELO ESCREVENTE',7.2,'F2',warnText);
     c.multiline(m+9,y-26,'Esta estimativa não constitui orçamento consolidado, recibo ou cobrança. Os valores podem mudar após a análise documental, fiscal e registral do caso concreto.',contentW-18,6.4,8,'F1',warnText,2);
     y-=46;
 
     c.rect(m,y-27,contentW,27,'#F7FAFD',line,.6);
     c.text(m+8,y-11,'VALIDADE INDICATIVA',6.2,'F2',muted);
-    c.text(m+8,y-21,validity+' dias, até '+dateBR(validUntil)+' • sujeita à atualização das tabelas e dos tributos aplicáveis.',6.8,'F1',text);
+    c.text(m+8,y-21,validity+' dias, até '+dateBR(validUntil)+' • tabela de emolumentos vigente na data de emissão ('+dateBR(emitted)+'); sujeita à atualização das tabelas e dos tributos aplicáveis na lavratura.',6.8,'F1',text);
     y-=38;
 
     var extra=[];
@@ -171,7 +171,7 @@
     c.text(pageW-m,signY+20,'Sávio Antonio Americano',8.3,'F3',navy,'right');
     c.text(pageW-m,signY+9,'Escrevente Autorizado',6.5,'F1',muted,'right');
     c.line(m,44,pageW-m,44,'#D8E2EB',.5);
-    c.text(m,32,'savioescrevente.com • estimativa preliminar não validada',5.5,'F1','#7A8996');
+    c.text(m,32,'Material informativo, sem caráter de proposta comercial • savioescrevente.com/calculadora.html',5.5,'F1','#7A8996');
     c.text(pageW-m,32,number+' • folha única',5.5,'F1','#7A8996','right');
 
     var content=c.toString();
