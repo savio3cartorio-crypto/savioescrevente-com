@@ -84,7 +84,7 @@ a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,inp
   .form-panel,.result-panel,.info-panel,.check-panel{padding:17px;border-radius:18px}.calc-layout{gap:16px}.calc-title{font-size:1.65rem}.calc-section{padding-top:15px;margin-top:15px}.calc-section-title{margin-bottom:10px}.option-grid{gap:8px}.option-card{min-height:auto;padding:12px 42px 12px 12px;border-radius:13px}.option-card strong{font-size:.94rem;margin:0 0 3px}.option-card span{font-size:.78rem}.option-card input{right:12px;top:50%;transform:translateY(-50%)}.complex-grid{grid-template-columns:1fr}.check-item{padding:11px 12px;border-radius:12px;font-size:.91rem}.calc-actions{display:grid;grid-template-columns:1fr;gap:9px}.calc-actions .button{width:100%}.result-panel{order:2;scroll-margin-top:74px}.result-line{display:grid;grid-template-columns:1fr auto;align-items:start;gap:8px;padding:11px 0;font-size:.9rem}.result-line strong{text-align:right}.result-total{display:block;padding:16px}.result-total strong{display:block;font-size:1.72rem;margin-top:8px}.mobile-result-anchor{display:block;height:1px;scroll-margin-top:76px}
   .check-panel h2{font-size:1.62rem!important}.checklist-wrap{gap:15px}.info-panel .button{width:100%}.check-item input{width:20px;height:20px}.progress-bar{height:8px}
   .contact-grid{gap:15px}.stats{gap:10px}.stat{padding:15px;border-radius:16px}.stat strong{font-size:1.42rem}.article h2{font-size:1.45rem;margin-top:25px}.article p,.article li{font-size:.95rem;line-height:1.68}.article blockquote{font-size:.93rem;margin:18px 0;padding:14px 16px}
-  .site-footer{margin-top:48px}.footer-top{gap:20px;padding:32px 0}.site-footer p,.site-footer a,.site-footer li{font-size:.9rem;line-height:1.58}.footer-bottom{flex-direction:column;font-size:.75rem;padding-bottom:18px}
+  .site-footer{margin-top:0}.footer-top{gap:20px;padding:32px 0}.site-footer p,.site-footer a,.site-footer li{font-size:.9rem;line-height:1.58}.footer-bottom{flex-direction:column;font-size:.75rem;padding-bottom:18px}
   .floating-icons{display:none!important}
   .reveal{transform:translateY(10px)}
 }
@@ -94,7 +94,7 @@ a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,inp
 }
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal,.button,.card,.article-card,.tool-card{transition:none!important}.reveal{opacity:1!important;transform:none!important}}
-@media print{.site-header,.site-footer,.button,.page-hero,.cta,.print-hide{display:none!important}.checklist-wrap{display:block}.check-panel{box-shadow:none;border:1px solid #bbb}.check-item{break-inside:avoid}.section{padding:20px 0}body{background:#fff}.reveal{opacity:1!important;transform:none!important}}
+@media print{.site-header,.site-footer,.button,.page-hero,.cta,.print-hide,.wa-float{display:none!important}.checklist-wrap{display:block}.check-panel{box-shadow:none;border:1px solid #bbb}.check-item{break-inside:avoid}.section{padding:20px 0}body{background:#fff}.reveal{opacity:1!important;transform:none!important}}
 
 /* PDF de orçamento - calculadora */
 .pdf-meta-details{margin-top:16px;border:1px solid var(--line);border-radius:16px;background:#f8fbfd;overflow:hidden}
@@ -109,3 +109,50 @@ a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,inp
 .pdf-result-help{margin:10px 0 0;color:var(--muted);font-size:.79rem;line-height:1.5}
 @media(min-width:761px){.result-actions{grid-template-columns:1fr 1fr}.result-actions .button{padding-inline:14px;font-size:.88rem}}
 @media(max-width:760px){.pdf-meta-details{border-radius:14px}.pdf-meta-details summary{padding:13px}.pdf-meta-grid{padding:2px 13px 0}.pdf-meta-help{padding:0 13px 13px}.result-actions{grid-template-columns:1fr}.result-actions .button{width:100%}}
+
+/* Breadcrumbs, cards e artigos/serviços unificados */
+.breadcrumbs a{color:rgba(255,255,255,.84);text-decoration:underline;text-underline-offset:3px}
+.breadcrumbs a:hover{color:#fff}
+.card-links{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:4px}
+.article a:not(.button){color:#007d92;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.article a:not(.button):hover{color:var(--navy2)}
+.article ul{padding-left:22px;margin:0 0 16px}
+.article li{margin-bottom:6px}
+.service-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:22px}
+.service-cta-box{margin-top:28px;padding:24px;border-radius:20px;background:linear-gradient(135deg,#04424e,#0a6d80 65%,#0a8aa5);color:#fff;box-shadow:var(--soft)}
+.service-cta-box h2{margin:0 0 8px;color:#fff;font-size:1.45rem}
+.service-cta-box p{margin:0;color:rgba(255,255,255,.86);line-height:1.6}
+.service-cta-box .service-actions{margin-top:16px}
+
+/* FAQ acordeão */
+.faq-wrap{max-width:860px}
+.faq-list{grid-template-columns:1fr}
+.faq details{padding:0;overflow:hidden;box-shadow:0 4px 16px rgba(6,60,70,.05)}
+.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;color:#0b4a56;line-height:1.35}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';display:grid;place-items:center;width:28px;height:28px;border-radius:999px;background:#e6f4f6;color:#007d92;font:800 1.05rem/1 Inter,sans-serif;flex:0 0 auto}
+.faq details[open] summary{border-bottom:1px solid #e6f0f2}
+.faq details[open] summary::after{content:'−'}
+.faq summary:focus-visible{outline:3px solid rgba(0,156,178,.28);outline-offset:-3px}
+.faq details .faq-answer{padding:0 20px 18px}
+.faq details p{margin:14px 0 0}
+.faq details a{color:#007d92;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* Filtros do Caderno do Cartório */
+.filter-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:14px}
+.filter-pills{display:flex;flex-wrap:wrap;gap:8px}
+.filter-pill{border:1px solid #cad9e4;background:#fff;color:#27465e;border-radius:999px;padding:9px 15px;min-height:40px;font-weight:750;font-size:.88rem;cursor:pointer;transition:background .16s ease,color .16s ease,border-color .16s ease}
+.filter-pill:hover{border-color:var(--teal);color:#0b4a56}
+.filter-pill.active{background:var(--navy2);border-color:var(--navy2);color:#fff}
+.filter-search{flex:1 1 240px;max-width:340px;min-height:44px;border-radius:999px;border:1px solid #cbd9e3;background:#fff;color:var(--text);padding:10px 16px;font-size:.95rem;outline:none}
+.filter-search:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(0,156,178,.13)}
+.filter-meta{margin:0 0 18px;color:var(--muted);font-size:.88rem}
+.filter-empty{margin-top:20px}
+
+/* Botão flutuante discreto de WhatsApp */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:900;display:inline-flex;align-items:center;gap:8px;padding:12px 16px;border-radius:999px;background:linear-gradient(135deg,#1d8f66,#0a7c8f);color:#fff;font-weight:800;font-size:.9rem;box-shadow:0 12px 28px rgba(6,60,70,.24);border:1px solid rgba(255,255,255,.22);transition:transform .18s ease,box-shadow .18s ease}
+.wa-float:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(6,60,70,.3)}
+.wa-float:focus-visible{outline:3px solid rgba(216,218,33,.7);outline-offset:3px}
+.wa-float svg{width:20px;height:20px;flex:0 0 auto;fill:currentColor}
+@media(max-width:480px){.wa-float{right:14px;bottom:14px;padding:13px;border-radius:999px}.wa-float span{display:none}}
+@media(max-width:760px){.filter-search{max-width:none;width:100%}.service-actions .button{width:100%}}

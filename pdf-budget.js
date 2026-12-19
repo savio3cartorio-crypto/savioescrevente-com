@@ -82,7 +82,7 @@
   function buildBudgetPdf(data){
     data=data||{};
     var pageW=595.28,pageH=841.89,m=36,contentW=pageW-(m*2),c=new Canvas();
-    var navy='#062F5B',blue='#0B568F',gold='#B8902E',light='#EAF2F9',line='#C6D5E3',text='#1E3850',muted='#607487',warnBg='#FFF9E9',warnText='#5E4B16';
+    var navy='#07333C',blue='#0A6D80',gold='#9FA316',light='#EBF6F7',line='#C6DCE0',text='#1F3B45',muted='#5B717C',warnBg='#FDFCEB',warnText='#53560A';
     var emitted=data.emittedAt?new Date(data.emittedAt):new Date();
     var validity=Number(data.validityDays||30);
     var validUntil=addDays(emitted,validity);
@@ -97,7 +97,7 @@
     c.text(m,787,'Sávio Escrevente',17,'F3',navy);
     c.text(m,773,'Escrevente do 3º Tabelião de Notas de Taubaté-SP • atendimento em home office',7.6,'F1',muted);
     c.text(m,761,'WhatsApp (12) 99249-0522 • seg–sex 8h30–12h e 13h30–18h • savioescrevente.com/calculadora.html',7.2,'F1',muted);
-    c.rect(421,760,138,50,'#F7FAFD',line,0.8);
+    c.rect(421,760,138,50,'#F5FAFA',line,0.8);
     c.rect(421,807,138,3,gold,null,0);
     c.text(431,794,'ORÇAMENTO Nº',6.6,'F2',muted);
     c.text(431,779,number,11,'F3',navy);
@@ -106,7 +106,7 @@
 
     c.rect(m,709,contentW,30,navy,null,0);
     c.text(m+10,720,'Orçamento de Emolumentos e Despesas',11,'F3','#FFFFFF');
-    c.text(pageW-m-10,720,nature,7.2,'F1','#E9F3FC','right');
+    c.text(pageW-m-10,720,nature,7.2,'F1','#DDF1F4','right');
 
     // Metadados
     var metaY=658,metaH=43,w1=207,w2=156,w3=contentW-w1-w2;
@@ -135,7 +135,7 @@
     y-=7;
     c.rect(m,y-42,contentW,42,blue,null,0);
     c.text(m+11,y-15,'TOTAL GERAL ESTIMADO',7.3,'F2','#FFFFFF');
-    c.text(m+11,y-29,'Emolumentos, tributos e despesas considerados nesta prévia',6.2,'F1','#D7E6F1');
+    c.text(m+11,y-29,'Emolumentos, tributos e despesas considerados nesta prévia',6.2,'F1','#DDF1F4');
     c.text(pageW-m-12,y-26,total,15,'F3','#FFFFFF','right');
     y-=50;
 
@@ -144,7 +144,7 @@
     c.multiline(m+9,y-26,'Esta estimativa não constitui orçamento consolidado, recibo ou cobrança. Os valores podem mudar após a análise documental, fiscal e registral do caso concreto.',contentW-18,6.4,8,'F1',warnText,2);
     y-=46;
 
-    c.rect(m,y-27,contentW,27,'#F7FAFD',line,.6);
+    c.rect(m,y-27,contentW,27,'#F5FAFA',line,.6);
     c.text(m+8,y-11,'VALIDADE INDICATIVA',6.2,'F2',muted);
     c.text(m+8,y-21,validity+' dias, até '+dateBR(validUntil)+' • tabela de emolumentos vigente na data de emissão ('+dateBR(emitted)+'); sujeita à atualização das tabelas e dos tributos aplicáveis na lavratura.',6.8,'F1',text);
     y-=38;
@@ -170,9 +170,9 @@
     c.multiline(m,signY+22,'Documento gerado eletronicamente em caráter preliminar. A emissão automática não representa validação humana do conteúdo nem confirmação definitiva dos valores.',340,5.8,7.2,'F1',muted,3);
     c.text(pageW-m,signY+20,'Sávio Antonio Americano',8.3,'F3',navy,'right');
     c.text(pageW-m,signY+9,'Escrevente Autorizado',6.5,'F1',muted,'right');
-    c.line(m,44,pageW-m,44,'#D8E2EB',.5);
-    c.text(m,32,'Material informativo, sem caráter de proposta comercial • savioescrevente.com/calculadora.html',5.5,'F1','#7A8996');
-    c.text(pageW-m,32,number+' • folha única',5.5,'F1','#7A8996','right');
+    c.line(m,44,pageW-m,44,'#D3E3E6',.5);
+    c.text(m,32,'Material informativo, sem caráter de proposta comercial • savioescrevente.com/calculadora.html',5.5,'F1','#6C808A');
+    c.text(pageW-m,32,number+' • folha única',5.5,'F1','#6C808A','right');
 
     var content=c.toString();
     var objects=[];
